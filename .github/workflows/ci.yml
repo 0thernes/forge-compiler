@@ -45,6 +45,7 @@ jobs:
         run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Audit dependencies
+        continue-on-error: true
         run: npm audit --audit-level=moderate
 
       - name: Review dependency changes

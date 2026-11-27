@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "FORGE Compiler"
+abstract: "An explainable FORGE language compiler, deterministic stack VM, retro browser workbench, and zero-dependency Node.js CLI."
+type: software
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+    email: "0_0@0thernes.art"
+version: "14.2.0"
+date-released: "2026-07-24"
+license: MIT
+repository-code: "https://github.com/0thernes/forge-compiler"
+url: "https://0thernes.github.io/forge-compiler/"

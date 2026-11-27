@@ -1,0 +1,21 @@
+# FORGE Compiler
+
+> Educational FORGE language compiler pipeline, deterministic stack VM, retro browser workbench, and zero-dependency Node.js CLI. Built and verified to the Build Standard for LLMs v1.2.0.
+
+Start with AGENTS.md for commands and hard rules.
+
+## Agent instructions
+
+- [AGENTS.md](AGENTS.md): canonical agent instructions, hard rules, layout, and known traps
+- [repo.yaml](repo.yaml): Build Standard v1.2.0 manifest and item statuses
+
+## Project docs
+
+- [README.md](README.md): purpose, pipeline, local commands, and live demo link
+- [CLAIMS.md](CLAIMS.md): every claim mapped to its command, test, and falsification criterion
+- [LIMITATIONS.md](LIMITATIONS.md): execution boundaries, browser baseline, and literal-versus-metaphor table
+- [REPLICATION.md](REPLICATION.md): step-by-step clean-clone verification protocol
+- [SECURITY.md](SECURITY.md): execution model, resource limits, and vulnerability reporting
+- [docs/LANGUAGE.md](docs/LANGUAGE.md): FORGE v14.2.0 language reference
+- [docs/CLI.md](docs/CLI.md): `forge.cli/v1` automation contract
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): compiler and VM architecture

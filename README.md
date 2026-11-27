@@ -78,7 +78,7 @@ maintainable project:
 - compilation in a Web Worker to keep the interface responsive;
 - versioned local draft persistence and stale-request protection;
 - 388 automated tests, coverage thresholds, linting, formatting, production
-  builds, dependency updates, and GitHub Pages deployment.
+  builds, and GitHub Pages deployment.
 
 The original v13 import paths remain as compatibility adapters to one canonical
 example and conformance corpus. The unrelated graphics and creature-simulation
